@@ -262,7 +262,7 @@ xkb_symbols "gost-14289-88" {
     key <AE04> { [      slash,        4,        U20BD, dollar ] }; // ruble
     key <AE05> { [   quotedbl,        5,      greater ] };
     key <AE06> { [      colon,        6,  asciicircum ] };
-    key <AE07> { [      comma,        7,   ampersand  ] };
+    key <AE07> { [      comma,        7,    ampersand ] };
     key <AE08> { [     period,        8,   apostrophe, dead_acute ] };
     key <AE09> { [ underscore,        9,    braceleft, U201E ] };
     key <AE10> { [   question,        0,   braceright, U201F ] };
@@ -280,31 +280,31 @@ xkb_symbols "phonetic" {
     name[Group1]= "Russian (phonetic)";
 
     key <TLDE>	{[       Cyrillic_yu,       Cyrillic_YU ]};
-    key <AE01> { [           1,      exclam  ] };
-    key <AE02> { [           2,          at  ] };
-    key <AE03> { [           3, Cyrillic_io  ] };
-    key <AE04> { [           4, Cyrillic_IO  ] };
-    key <AE05> { [           5, Cyrillic_hardsign  ] };
-    key <AE06> { [           6, Cyrillic_HARDSIGN  ] };
-    key <AE07> { [           7,   ampersand  ] };
-    key <AE08> { [           8,    asterisk  ] };
-    key <AE09> { [           9,   parenleft  ] };
-    key <AE10> { [           0,  parenright  ] };
-    key <AE11> { [       minus,  underscore  ] };
+    key <AE01>	{[                 1,            exclam ]};
+    key <AE02>	{[                 2,                at ]};
+    key <AE03>	{[                 3,       Cyrillic_io ]};
+    key <AE04>	{[                 4,       Cyrillic_IO ]};
+    key <AE05>	{[                 5, Cyrillic_hardsign ]};
+    key <AE06>	{[                 6, Cyrillic_HARDSIGN ]};
+    key <AE07>	{[                 7,         ampersand ]};
+    key <AE08>	{[                 8,          asterisk ]};
+    key <AE09>	{[                 9,         parenleft ]};
+    key <AE10>	{[                 0,        parenright ]};
+    key <AE11>	{[             minus,        underscore ]};
     key <AE12>	{[      Cyrillic_che,      Cyrillic_CHE ]};
 
-    key <LatQ> { [       Cyrillic_ya,       Cyrillic_YA  ] };
-    key <LatW> { [       Cyrillic_ve,       Cyrillic_VE  ] };
+    key <LatQ>	{[       Cyrillic_ya,       Cyrillic_YA ]};
+    key <LatW>	{[       Cyrillic_ve,       Cyrillic_VE ]};
     key <AD03>	{[       Cyrillic_ie,       Cyrillic_IE ]};
     key <AD04>	{[       Cyrillic_er,       Cyrillic_ER ]};
     key <AD05>	{[       Cyrillic_te,       Cyrillic_TE ]};
-    key <LatY> { [     Cyrillic_yeru,     Cyrillic_YERU  ] };
+    key <LatY>	{[     Cyrillic_yeru,     Cyrillic_YERU ]};
     key <AD07>	{[        Cyrillic_u,        Cyrillic_U ]};
     key <AD08>	{[        Cyrillic_i,        Cyrillic_I ]};
     key <AD09>	{[        Cyrillic_o,        Cyrillic_O ]};
     key <AD10>	{[       Cyrillic_pe,       Cyrillic_PE ]};
-    key <AD11> { [      Cyrillic_sha,      Cyrillic_SHA  ] };
-    key <AD12> { [    Cyrillic_shcha,    Cyrillic_SHCHA  ] };
+    key <AD11>	{[      Cyrillic_sha,      Cyrillic_SHA ]};
+    key <AD12>	{[    Cyrillic_shcha,    Cyrillic_SHCHA ]};
 
     key <LatA>	{[        Cyrillic_a,        Cyrillic_A ]};
     key <AC02>	{[       Cyrillic_es,       Cyrillic_ES ]};
@@ -317,7 +317,7 @@ xkb_symbols "phonetic" {
     key <AC09>	{[       Cyrillic_el,       Cyrillic_EL ]};
     key <AC10>	{[         semicolon,             colon ]};
     key <AC11>	{[        apostrophe,          quotedbl ]};
-    key <BKSL> { [        Cyrillic_e,        Cyrillic_E  ] };
+    key <BKSL>	{[        Cyrillic_e,        Cyrillic_E ]};
 
     key <LSGT>	{[               bar,         brokenbar ]};
     key <LatZ>	{[       Cyrillic_ze,       Cyrillic_ZE ]};
@@ -339,7 +339,7 @@ xkb_symbols "phonetic_winkeys" {
 
     name[Group1]= "Russian (phonetic, Windows)";
 
-    key <AE12> { [ Cyrillic_softsign, Cyrillic_SOFTSIGN  ] };
+    key <AE12>	{[ Cyrillic_softsign, Cyrillic_SOFTSIGN ]};
     key <AC06>	{[      Cyrillic_che,      Cyrillic_CHE ]};
     key <AB02>	{[       Cyrillic_ha,       Cyrillic_HA ]};
 };
@@ -351,7 +351,7 @@ xkb_symbols "phonetic_YAZHERTY" {
 
     name[Group1]= "Russian (phonetic, YAZHERTY)";
 
-    key	<LatW> {	[     Cyrillic_zhe,     Cyrillic_ZHE	]	};
+    key <LatW>	{[      Cyrillic_zhe,      Cyrillic_ZHE ]};
     key <AB04>	{[       Cyrillic_ve,       Cyrillic_VE ]};
 };
 
@@ -626,17 +626,17 @@ xkb_symbols "phonetic_azerty" {
     name[Group1]= "Russian (phonetic, AZERTY)";
 
     key <TLDE>	{[     Cyrillic_yu,     Cyrillic_YU  ]};
-    key <AE01>	{[  ampersand,         1,  onesuperior,   exclamdown ]};
-    key <AE02>	{[     eacute,         2,   asciitilde,    oneeighth ]};
-    key <AE03>	{[   quotedbl,         3,   numbersign,     sterling ]};
-    key <AE04>	{[ apostrophe,         4,    braceleft,       dollar ]};
-    key <AE05>	{[  parenleft,         5,  bracketleft, threeeighths ]};
-    key <AE06>	{[      minus,         6,          bar,  fiveeighths ]};
-    key <AE07>	{[     egrave,         7,        grave, seveneighths ]};
-    key <AE08>	{[ underscore,         8,    backslash,    trademark ]};
-    key <AE09>	{[   ccedilla,         9,  asciicircum,    plusminus ]};
-    key <AE10>	{[     agrave,         0,           at,       degree ]};
-    key <AE11>	{[ parenright,    degree, bracketright, questiondown ]};
+    key <AE01>	{[       ampersand,               1,     onesuperior,    exclamdown ]};
+    key <AE02>	{[          eacute,               2,      asciitilde,     oneeighth ]};
+    key <AE03>	{[        quotedbl,               3,      numbersign,      sterling ]};
+    key <AE04>	{[      apostrophe,               4,       braceleft,        dollar ]};
+    key <AE05>	{[       parenleft,               5,     bracketleft,  threeeighths ]};
+    key <AE06>	{[           minus,               6,             bar,   fiveeighths ]};
+    key <AE07>	{[          egrave,               7,           grave,  seveneighths ]};
+    key <AE08>	{[      underscore,               8,       backslash,     trademark ]};
+    key <AE09>	{[        ccedilla,               9,     asciicircum,     plusminus ]};
+    key <AE10>	{[          agrave,               0,              at,        degree ]};
+    key <AE11>	{[      parenright,          degree,    bracketright,  questiondown ]};
     key <AE12>	{[    Cyrillic_che,    Cyrillic_CHE,      braceright,   dead_ogonek ]};
 
     key <AD01>	{[      Cyrillic_a,      Cyrillic_A  ]};
@@ -672,10 +672,10 @@ xkb_symbols "phonetic_azerty" {
     key <AB04>	{[    Cyrillic_zhe,    Cyrillic_ZHE  ]};
     key <AB05>	{[     Cyrillic_be,     Cyrillic_BE  ]};
     key <AB06>	{[     Cyrillic_en,     Cyrillic_EN  ]};
-    key <AB07>	{[      comma,  question,        acute,  doubleacute ]};
-    key <AB08>	{[  semicolon,    period,        U2022,     multiply ]}; // bullet
-    key <AB09>	{[      colon,     slash, periodcentered,   division ]};
-    key <AB10>	{[     exclam,   section, dead_belowdot,dead_abovedot]};
+    key <AB07>	{[           comma,        question,           acute,   doubleacute ]};
+    key <AB08>	{[       semicolon,          period,           U2022,      multiply ]}; // bullet
+    key <AB09>	{[           colon,           slash,  periodcentered,      division ]};
+    key <AB10>	{[          exclam,         section,   dead_belowdot, dead_abovedot ]};
 
     include "level3(ralt_switch)"
 };
@@ -793,8 +793,8 @@ xkb_symbols "ab" {
 // https://forum.colemak.com/viewtopic.php?id=519
 //
 // ┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┲━━━━━━━━━┓
-// │ Ё ‶ │ ! ˝ │ " ² │ № ³ │ ; £ │ % ¥ │ : ¯ │ ?   │ * ₴ │ ( { │ ) } │ _ — │ + ÷ ┃ ⌫       ┃
-// │ ё ` │ 1 ´ │ 2 ¨ │ 3 # │ 4 $ │ 5 € │ 6 ˘ │ 7 & │ 8 ₽ │ 9 [ │ 0 ] │ - – │ = × ┃Backspace┃
+// │ Ё ◌̏ │ ! ◌̋ │ " ² │ № ³ │ ; £ │ % ¥ │ : ◌̄ │ ?   │ * ₴ │ ( { │ ) } │ _ — │ + ÷ ┃ ⌫       ┃
+// │ ё ◌̀ │ 1 ◌́ │ 2 ◌̈ │ 3 # │ 4 $ │ 5 € │ 6 ◌̆ │ 7 & │ 8 ₽ │ 9 [ │ 0 ] │ - – │ = × ┃Backspace┃
 // ┢━━━━━┷━┱───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┺━┳━━━━━━━┫
 // ┃       ┃ Я Ѣ │ Ж Ѵ │ Ф Ѳ │ П   │ Г Ґ │ й Ј │ Л Љ │ У Ў │ Ы Ї │ Ю : │ Ш „ │ Щ “ ┃ Enter ┃
 // ┃ Tab ↹ ┃ я ѣ │ ж ѵ │ ф ѳ │ п   │ г ґ │ й ј │ л љ │ у ў │ ы ї │ ю ; │ ш « │ щ » ┃   ⏎   ┃
@@ -943,7 +943,7 @@ xkb_symbols "chu" {
 //
 // ┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┲━━━━━━━━━┓
 // │ ' ~ │ ! ≈ │ " ∞ │ № ₴ │ ; € │ % ‰ │ : ≤ │ ? ≥ │ * × │ ( { │ ) } │ _ – │ + ± ┃ ⌫       ┃
-// │ ’  ́ │ 1 ÷ │ 2 ¤ │ 3 § │ 4 $ │ 5 ° │ 6 < │ 7 > │ 8 • │ 9 [ │ 0 ] │ - — │ = ≠ ┃Backspace┃
+// │ ’ ◌́ │ 1 ÷ │ 2 ¤ │ 3 § │ 4 $ │ 5 ° │ 6 < │ 7 > │ 8 • │ 9 [ │ 0 ] │ - — │ = ≠ ┃Backspace┃
 // ┢━━━━━┷━┱───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┺━┳━━━━━━━┫
 // ┃       ┃ Й   │ Ц   │ У Ў │ К   │ Е Ё │ Н   │ Г Ґ │ Ш   │ Щ   │ З   │ Х   │ Ъ Ї ┃ Enter ┃
 // ┃ Tab ↹ ┃ й   │ ц   │ у ў │ к ® │ е ё │ н   │ г ґ │ ш   │ щ   │ з   │ х   │ ъ ї ┃   ⏎   ┃
@@ -1083,7 +1083,7 @@ xkb_symbols "prxn" {
 
     key <AC01> { [      Cyrillic_ef,      Cyrillic_EF,                       U0473,                  U0472,     U04C4,    U04C3,                                  U04FB,    U04FA ] };	                             // ф Ф ѳ Ѳ ӄ Ӄ ӻ Ӻ
     key <AC02> { [     Cyrillic_yeru,   Cyrillic_YERU,                 Ukrainian_i,            Ukrainian_I,     U04D5,    U04D4,                                  U04A9,    U04A8 ] };	                             // ы Ы і І ӕ Ӕ ҩ Ҩ
-    key	<AC03> { [     Cyrillic_ve,       Cyrillic_VE,                       U051D,                  U051C,     U0529,    U0528,                                  U0527,    U0526 ] };                               // в В ԝ Ԝ ԩ Ԩ ԧ Ԧ
+    key <AC03> { [     Cyrillic_ve,       Cyrillic_VE,                       U051D,                  U051C,     U0529,    U0528,                                  U0527,    U0526 ] };                               // в В ԝ Ԝ ԩ Ԩ ԧ Ԧ
     key <AC04> { [        Cyrillic_a,      Cyrillic_A,              Cyrillic_schwa,         Cyrillic_SCHWA,     UA657,    UA656,                                  UA655,    UA654 ] };                               // а А ә Ә ꙗ Ꙗ ꙕ Ꙕ
     key <AC05> { [       Cyrillic_pe,     Cyrillic_PE,                       U0525,                  U0524,     U0471,    U0470,                                  UA65F,    UA65E ] };                               // п П ԥ Ԥ ѱ Ѱ ꙟ Ꙟ
     key <AC06> { [       Cyrillic_er,     Cyrillic_ER,                       U0481,                  U0480,     U048F,    U048E,                                  U0521,    U0520 ] };                               // р Р ҁ Ҁ ҏ Ҏ ԡ Ԡ
@@ -1141,12 +1141,12 @@ xkb_symbols "unipunct" {
 // фФ ыЫ вВ аА пП рР оОёЁ лЛ дД ;: '"           //"
 // яЯ чЧцЦ сС мМ иИйЙ тТ ьЬъЪ ,< .> /?
 
- include "us(basic)"
+    include "us(basic)"
 
- name[Group1]= "Russian (with US punctuation)";
+    name[Group1]= "Russian (with US punctuation)";
 
- // Единственный символ, который отсутствует на US раскладке - №
- key <AE03> { [ 3,             numbersign, 3, numerosign  ] };
+    // Единственный символ, который отсутствует на US раскладке - №
+    key <AE03>	{[ 3,             numbersign,      3, numerosign ]};
 
     key <AD01>	{[ Cyrillic_ha,   Cyrillic_HA  ]};
     key <AD02>	{[ Cyrillic_be,   Cyrillic_BE  ]};
@@ -1185,13 +1185,13 @@ xkb_symbols "phonetic_mac" {
 
     name[Group1]= "Russian (phonetic, Macintosh)";
 
-    key <TLDE> { [    Cyrillic_shcha,    Cyrillic_SHCHA  ] };
-    key <AE03> { [                 3,        numbersign, numerosign  ] };
-    key <AE04> { [                 4,            dollar, U20BD       ] }; // ruble
-    key <AE05> { [                 5,           percent  ] };
-    key <AE06> { [                 6,       asciicircum  ] };
-    key <AE11> { [ Cyrillic_softsign, Cyrillic_SOFTSIGN, minus,       underscore  ] };
-    key <AE12> { [ Cyrillic_hardsign, Cyrillic_HARDSIGN, equal,       plus        ] };
+    key <TLDE>	{[    Cyrillic_shcha,    Cyrillic_SHCHA  ]};
+    key <AE03>	{[                 3,        numbersign,     numerosign   ]};
+    key <AE04>	{[                 4,            dollar,     U20BD        ]}; // ruble
+    key <AE05>	{[                 5,           percent  ]};
+    key <AE06>	{[                 6,       asciicircum  ]};
+    key <AE11>	{[ Cyrillic_softsign, Cyrillic_SOFTSIGN,     minus,       underscore  ]};
+    key <AE12>	{[ Cyrillic_hardsign, Cyrillic_HARDSIGN,     equal,       plus        ]};
 
     key <AD02>	{[      Cyrillic_sha,      Cyrillic_SHA  ]};
     key <AD03>	{[       Cyrillic_ie,       Cyrillic_IE,     Cyrillic_io, Cyrillic_IO ]};
@@ -1349,6 +1349,8 @@ xkb_symbols "typo" {
     key <AD11> { [ NoSymbol, NoSymbol,        bracketleft,           braceleft ] };
     key <AD12> { [ NoSymbol, NoSymbol,       bracketright,          braceright ] };
 
+    key <BKSL> { [ NoSymbol, NoSymbol,                bar                      ] };
+
     key <AB08> { [ NoSymbol, NoSymbol,      guillemotleft,  doublelowquotemark ] };
     key <AB09> { [ NoSymbol, NoSymbol,     guillemotright, leftdoublequotemark ] };
     key <AB10> { [ NoSymbol, NoSymbol,           ellipsis,               U2019 ] }; // Right Single Quotation Mark
@@ -1377,4 +1379,193 @@ xkb_symbols "rtu" {
     key <AC11> { [ NoSymbol, NoSymbol,            bracketleft,              braceleft ] };
 
     include "level3(ralt_switch)"
+};
+
+// Diktor is an ergonomic alternative to the JCUKEN layout (see: ru(winkeys)),
+// adapting Dvorak design principles for Russian.
+partial alphanumeric_keys
+xkb_symbols "diktor" {
+    name[Group1]= "Russian (Diktor)";
+
+    key <TLDE> { [       Cyrillic_io,       Cyrillic_IO ] };
+    key <AE01> { [                 1, Cyrillic_HARDSIGN ] };
+    key <AE02> { [                 2, Cyrillic_SOFTSIGN ] };
+    key <AE03> { [                 3,        numerosign ] };
+    key <AE04> { [                 4,           percent ] };
+    key <AE05> { [                 5,             colon ] };
+    key <AE06> { [                 6,         semicolon ] };
+    key <AE07> { [                 7,             minus ] };
+    key <AE08> { [                 8,          quotedbl ] };
+    key <AE09> { [                 9,         parenleft ] };
+    key <AE10> { [                 0,        parenright ] };
+    key <AE11> { [          asterisk,        underscore ] };
+    key <AE12> { [             equal,              plus ] };
+
+    key <AD01> { [      Cyrillic_tse,      Cyrillic_TSE ] };
+    key <AD02> { [ Cyrillic_softsign, Cyrillic_hardsign ] };
+    key <AD03> { [       Cyrillic_ya,       Cyrillic_YA ] };
+    key <AD04> { [             comma,          question ] };
+    key <AD05> { [            period,            exclam ] };
+    key <AD06> { [       Cyrillic_ze,       Cyrillic_ZE ] };
+    key <AD07> { [       Cyrillic_ve,       Cyrillic_VE ] };
+    key <AD08> { [       Cyrillic_ka,       Cyrillic_KA ] };
+    key <AD09> { [       Cyrillic_de,       Cyrillic_DE ] };
+    key <AD10> { [      Cyrillic_che,      Cyrillic_CHE ] };
+    key <AD11> { [      Cyrillic_sha,      Cyrillic_SHA ] };
+    key <AD12> { [    Cyrillic_shcha,    Cyrillic_SHCHA ] };
+
+    key <AC01> { [        Cyrillic_u,        Cyrillic_U ] };
+    key <AC02> { [        Cyrillic_i,        Cyrillic_I ] };
+    key <AC03> { [       Cyrillic_ie,       Cyrillic_IE ] };
+    key <AC04> { [        Cyrillic_o,        Cyrillic_O ] };
+    key <AC05> { [        Cyrillic_a,        Cyrillic_A ] };
+    key <AC06> { [       Cyrillic_el,       Cyrillic_EL ] };
+    key <AC07> { [       Cyrillic_en,       Cyrillic_EN ] };
+    key <AC08> { [       Cyrillic_te,       Cyrillic_TE ] };
+    key <AC09> { [       Cyrillic_es,       Cyrillic_ES ] };
+    key <AC10> { [       Cyrillic_er,       Cyrillic_ER ] };
+    key <AC11> { [   Cyrillic_shorti,   Cyrillic_SHORTI ] };
+    key <BKSL> { [             slash,         backslash ] };
+
+    key <AB01> { [       Cyrillic_ef,       Cyrillic_EF ] };
+    key <AB02> { [        Cyrillic_e,        Cyrillic_E ] };
+    key <AB03> { [       Cyrillic_ha,       Cyrillic_HA ] };
+    key <AB04> { [     Cyrillic_yeru,     Cyrillic_YERU ] };
+    key <AB05> { [       Cyrillic_yu,       Cyrillic_YU ] };
+    key <AB06> { [       Cyrillic_be,       Cyrillic_BE ] };
+    key <AB07> { [       Cyrillic_em,       Cyrillic_EM ] };
+    key <AB08> { [       Cyrillic_pe,       Cyrillic_PE ] };
+    key <AB09> { [      Cyrillic_ghe,      Cyrillic_GHE ] };
+    key <AB10> { [      Cyrillic_zhe,      Cyrillic_ZHE ] };
+};
+
+// RuIntl cyrillic keyboard layout
+// Based on the Russian standard keyboard layout
+// Denis Kaliberov <denis_kaliberov@mail.ru>
+// Updated 2022-11-04
+// Version 1.1
+partial alphanumeric_keys
+xkb_symbols "ruintl_ru" {
+
+    name[Group1]= "Russian (international, RU)";
+
+    include "ru(common)"
+
+    key <TLDE> { [ NoSymbol,   NoSymbol,          grave, U0301 ] };
+    key <AE01> { [ NoSymbol,     exclam,          U20BD, onesuperior ] };
+    key <AE02> { [ NoSymbol,   quotedbl,             at, twosuperior ] };
+    key <AE03> { [ NoSymbol, numbersign,     numerosign, threesuperior ] };
+    key <AE04> { [ NoSymbol,  semicolon,         dollar, currency ] };
+    key <AE05> { [ NoSymbol,    percent,       EuroSign, sterling ] };
+    key <AE06> { [ NoSymbol,      colon,    asciicircum, onequarter ] };
+    key <AE07> { [ NoSymbol,   question,      ampersand, onehalf ] };
+    key <AE08> { [ NoSymbol,   asterisk,     asciitilde, threequarters ] };
+    key <AE09> { [ NoSymbol,  parenleft,  guillemotleft, plusminus ] };
+    key <AE10> { [ NoSymbol, parenright, guillemotright, trademark ] };
+    key <AE11> { [ NoSymbol, underscore,            yen, U20B4 ] };
+    key <AE12> { [ NoSymbol,       plus,       multiply, division ] };
+
+    key <AD02> { [ NoSymbol,   NoSymbol,  Cyrillic_dzhe, Cyrillic_DZHE ] };
+    key <AD04> { [ NoSymbol,   NoSymbol,      paragraph, registered ] };
+    key <AD05> { [ NoSymbol,   NoSymbol,   Ukrainian_ie, Ukrainian_IE ] };
+    key <AD06> { [ NoSymbol,   NoSymbol,   Cyrillic_nje, Cyrillic_NJE ] };
+    key <AD07> { [ NoSymbol,   NoSymbol, Ukrainian_ghe_with_upturn, Ukrainian_GHE_WITH_UPTURN ] };
+    key <AD08> { [ NoSymbol,   NoSymbol,   Ukrainian_yi, Ukrainian_YI ] };
+    key <AD09> { [ NoSymbol,   NoSymbol, Byelorussian_shortu, Byelorussian_SHORTU ] };
+    key <AD11> { [ NoSymbol,   NoSymbol,      braceleft, leftdoublequotemark ] };
+    key <AD12> { [ NoSymbol,   NoSymbol,     braceright, rightdoublequotemark ] };
+    key <BKSL> { [    slash,  backslash,            bar, notsign ] };
+
+    key <AC02> { [ NoSymbol,   NoSymbol,        section, section ] };
+    key <AC04> { [ NoSymbol,   NoSymbol,     VoidSymbol, ordfeminine ] };
+    key <AC05> { [ NoSymbol,   NoSymbol,    Greek_OMEGA, VoidSymbol ] };
+    key <AC07> { [ NoSymbol,   NoSymbol,    Cyrillic_je, Cyrillic_JE ] };
+    key <AC08> { [ NoSymbol,   NoSymbol,   Cyrillic_lje, Cyrillic_LJE ] };
+    key <AC09> { [ NoSymbol,   NoSymbol,    Serbian_dje, Serbian_DJE ] };
+    key <AC10> { [ NoSymbol,   NoSymbol,    bracketleft, leftsinglequotemark ] };
+    key <AC11> { [ NoSymbol,   NoSymbol,   bracketright, rightsinglequotemark ] };
+
+    key <LSGT> { [    slash,  backslash,            bar, notsign ] };
+    key <AB01> { [ NoSymbol,   NoSymbol,              s, S ] };
+    key <AB02> { [ NoSymbol,   NoSymbol,   Serbian_tshe, Serbian_TSHE ] };
+    key <AB03> { [ NoSymbol,   NoSymbol,           cent, copyright ] };
+    key <AB04> { [ NoSymbol,   NoSymbol,      downarrow, uparrow ] };
+    key <AB05> { [ NoSymbol,   NoSymbol,    Ukrainian_i, Ukrainian_I ] };
+    key <AB07> { [ NoSymbol,   NoSymbol,             mu, masculine ] };
+    key <AB08> { [ NoSymbol,   NoSymbol,           less, leftarrow ] };
+    key <AB09> { [ NoSymbol,   NoSymbol,        greater, rightarrow ] };
+    key <AB10> { [   period,      comma,     apostrophe, degree ] };
+
+    key <SPCE> { [    space,      space,   nobreakspace, nobreakspace ] };
+};
+
+// RuIntl latin keyboard layout
+// Based on the English standard keyboard layout
+// Denis Kaliberov <denis_kaliberov@mail.ru>
+// Updated 2022-11-04
+// Version 1.1
+partial alphanumeric_keys
+xkb_symbols "ruintl_en" {
+
+    name[Group1]= "Russian (international, EN)";
+
+    include "us(basic)"
+
+    key <TLDE> { [ dead_grave, dead_acute,        grave, U0301 ] };
+    key <AE01> { [ NoSymbol,     exclam,     exclamdown, onesuperior ] };
+    key <AE02> { [ NoSymbol,   quotedbl,             at, twosuperior ] };
+    key <AE03> { [ NoSymbol, numbersign,   questiondown, threesuperior ] };
+    key <AE04> { [ NoSymbol,  semicolon,         dollar, currency ] };
+    key <AE05> { [ NoSymbol,    percent,       EuroSign, sterling ] };
+    key <AE06> { [ NoSymbol,      colon,    asciicircum, onequarter ] };
+    key <AE07> { [ NoSymbol,   question,      ampersand, onehalf ] };
+    key <AE08> { [ NoSymbol,   asterisk,     asciitilde, threequarters ] };
+    key <AE09> { [ NoSymbol,  parenleft,  guillemotleft, plusminus ] };
+    key <AE10> { [ NoSymbol, parenright, guillemotright, trademark ] };
+    key <AE11> { [ NoSymbol, underscore,            yen, dead_abovering ] };
+    key <AE12> { [ NoSymbol,       plus,       multiply, division ] };
+
+    key <AD01> { [ NoSymbol,   NoSymbol,     adiaeresis, Adiaeresis ] };
+    key <AD02> { [ NoSymbol,   NoSymbol,          aring, Aring ] };
+    key <AD03> { [ NoSymbol,   NoSymbol,         eacute, Eacute ] };
+    key <AD04> { [ NoSymbol,   NoSymbol,      paragraph, registered ] };
+    key <AD05> { [ NoSymbol,   NoSymbol,          thorn, THORN ] };
+    key <AD06> { [ NoSymbol,   NoSymbol,     udiaeresis, Udiaeresis ] };
+    key <AD07> { [ NoSymbol,   NoSymbol,         uacute, Uacute ] };
+    key <AD08> { [ NoSymbol,   NoSymbol,         iacute, Iacute ] };
+    key <AD09> { [ NoSymbol,   NoSymbol,         oacute, Oacute ] };
+    key <AD10> { [ NoSymbol,   NoSymbol,     odiaeresis, Odiaeresis ] };
+    key <AD11> { [ dead_circumflex, dead_diaeresis, braceleft, leftdoublequotemark ] };
+    key <AD12> { [ dead_tilde, dead_macron, braceright, rightdoublequotemark ] };
+    key <BKSL> { [    slash,  backslash,            bar, notsign ] };
+
+    key <AC01> { [ NoSymbol,   NoSymbol,         aacute, Aacute ] };
+    key <AC02> { [ NoSymbol,   NoSymbol,         ssharp, section ] };
+    key <AC03> { [ NoSymbol,   NoSymbol,            eth, ETH ] };
+    key <AC04> { [ NoSymbol,   NoSymbol,     VoidSymbol, ordfeminine ] };
+    key <AC05> { [ NoSymbol,   NoSymbol,    Greek_OMEGA, VoidSymbol ] };
+    key <AC06> { [ NoSymbol,   NoSymbol,        hstroke, Hstroke ] };
+    key <AC07> { [ NoSymbol,   NoSymbol,         oslash, Ooblique ] };
+    key <AC08> { [ NoSymbol,   NoSymbol,             oe, OE ] };
+    key <AC09> { [ NoSymbol,   NoSymbol,        lstroke, Lstroke ] };
+    key <AC10> { [ dead_cedilla, dead_ogonek, bracketleft, leftsinglequotemark ] };
+    key <AC11> { [ dead_doubleacute, dead_breve, bracketright, rightsinglequotemark ] };
+
+    key <LSGT> { [    slash,  backslash,            bar, notsign ] };
+    key <AB01> { [ NoSymbol,   NoSymbol,             ae, AE ] };
+    key <AB03> { [ NoSymbol,   NoSymbol,           cent, copyright ] };
+    key <AB04> { [ NoSymbol,   NoSymbol,      downarrow, uparrow ] };
+    key <AB05> { [ NoSymbol,   NoSymbol,          U0133, U0132 ] };
+    key <AB06> { [ NoSymbol,   NoSymbol,         ntilde, Ntilde ] };
+    key <AB07> { [ NoSymbol,   NoSymbol,             mu, masculine ] };
+    key <AB08> { [ ccedilla,   Ccedilla,           less, leftarrow ] };
+    key <AB09> { [ dead_abovedot, dead_caron, greater, rightarrow ] };
+    key <AB10> { [   period,      comma,     apostrophe, degree ] };
+
+    key <SPCE> { [    space,      space,   nobreakspace, nobreakspace ] };
+};
+
+// Compatibility mapping
+partial xkb_symbols "os" {
+    include "ru(os_legacy)"
 };
