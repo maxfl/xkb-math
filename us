@@ -85,7 +85,7 @@ xkb_symbols "basic" {
     key <AB07> {[ m,            M,           U03BC, U00B5             ]}; // μ, micro µ
     key <AB08> {[ comma,        less,        U2264, U2272             ]}; // ≤, ≲
     key <AB09> {[ period,       greater,     U2265, U2273             ]}; // ≥, ≳
-    key <AB10> {[ slash,        question,    U221A                    ]}; // √
+    key <AB10> {[ slash,        question,    U221A, UFFFD             ]}; // √, �
 
     key <SPCE> {[ space,        space,       nobreakspace, U202F  ]   }; // nobreak space, narrow nobreak space
 };
@@ -2063,7 +2063,7 @@ xkb_symbols "crd" {
 
 
 partial alphanumeric_keys
-	xkb_symbols "sun_type6" {
+xkb_symbols "sun_type6" {
 	include "sun_vndr/us(sun_type6)"
 };
 

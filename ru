@@ -65,11 +65,11 @@ xkb_symbols "winkeys" {
     key <AD11> {[ Cyrillic_ha,       Cyrillic_HA,       bracketright, braceright    ]};
     key <AD12> {[ Cyrillic_hardsign, Cyrillic_HARDSIGN, U2329,        U232A         ]}; // 〈, 〉
 
-    key <AC06> {[ Cyrillic_er,       Cyrillic_ER,       U2190,        U2190         ]}; // ←, ←
+    key <AC06> {[ Cyrillic_er,       Cyrillic_ER,       U2190,        U2194         ]}; // ←, ↔
     key <AC07> {[ Cyrillic_o,        Cyrillic_O,        U2193,        U2195         ]}; // ↓, ↕
     key <AC08> {[ Cyrillic_el,       Cyrillic_EL,       U2191,        U2194         ]}; // ↑, ↔
     key <AC09> {[ Cyrillic_de,       Cyrillic_DE,       U2192,        U2192         ]}; // →, →
-    key <AC10> {[ Cyrillic_zhe,      Cyrillic_ZHE,      U2022,        U21AA         ]}; //  •, ↪
+    key <AC10> {[ Cyrillic_zhe,      Cyrillic_ZHE,      U2022,        U21AA         ]}; // •, ↪
 
     // Middle row
     key <AC01> {[ Cyrillic_ef,       Cyrillic_EF,       Greek_phi,    Greek_PHI     ]}; // φ, Φ
@@ -84,7 +84,7 @@ xkb_symbols "winkeys" {
     key <AB09> {[ Cyrillic_yu,       Cyrillic_YU,       U00BB,        U2265         ]}; // », ≥
 
     key <AB10> {[ period,            comma,             U2272,        U2273         ]}; // ≲, ≳
-    key <BKSL> {[ backslash,         slash                                          ]}; //
+    key <BKSL> {[ backslash,         slash,             U221A,        UFFFD         ]}; // √, �
 
 
     key <SPCE> {[ space,        space,       nobreakspace, U202F  ]   }; // nobreak space, narrow nobreak space
@@ -1000,7 +1000,7 @@ xkb_symbols "ruu" {
 };
 
 partial alphanumeric_keys
-	xkb_symbols "sun_type6" {
+xkb_symbols "sun_type6" {
 	include "sun_vndr/ru(sun_type6)"
 };
 
