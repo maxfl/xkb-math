@@ -53,7 +53,7 @@ xkb_symbols "winkeys" {
     key <FK08> {[  F8,  F8, infinity, U221D                           ]}; // ∞, ∝
     key <FK09> {[  F9,  F9, U226A                                     ]}; // ≪
     key <FK10> {[ F10, F10, U226B                                     ]}; // ≫
-    key <FK11> {[ F11, F11, U2212                                     ]}; // − (minus)
+    key <FK11> {[ F11, F11, U2212, U0332                              ]}; // − (minus), _ (combining underline)
     key <FK12> {[ F12, F12, U2248                                     ]}; // ≈
 
     // TOP row
